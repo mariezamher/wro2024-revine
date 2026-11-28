@@ -86,9 +86,7 @@ This experience has reminded us that endorsing difficulties means finding soluti
 
 ### 2.2 Flow Diagram
 
-<p align = "center">
-  <img src = "https://github.com/user-attachments/assets/337bbe93-56a9-46f5-a133-f05e7a8f700a">
-  </p>
+See the [Open Challenge flow diagram](schemes/flow_diagram_open_challenge.jpeg) and [Obstacle Challenge flow diagram](schemes/flow_diagram_obstacle_challenge.jpeg).
 
 > [!TIP]
 > You can find our Open Challenge and Obstacle Challenge diagram separately in the folder [schemes](schemes) of this repository.
@@ -120,14 +118,12 @@ Component | Quantity | Function |
 | 310 DC geared Encoder Motor | 1 | A high-speed DC motor used for propelling the car. |
 | Monocular Camera | 1 | A camera used for capturing images and videos, can be used for computer vision or live streaming. |
 | Jumper Cables | 17 | Used to connect various components together. |
-| USB Cable | 3 | A cable to connect the Raspberry Pi4 to the camera, Raspberry to Lidar, and Raspberry to Controller. |
+| USB Cable | 3 | A cable to connect the Raspberry Pi5 to the camera, Raspberry to Lidar, and Raspberry to Controller. |
 | ⁠Li-Po Battery 7.4 V 2200 mAh 20C | 1 | A lithium polymer battery that provides portable, high-density power. |
 
 ### 3.2 Wiring Diagram
 
-<p align = "center">
-  <img src = "https://github.com/user-attachments/assets/c9d2e663-1c4f-429b-adc3-aad25e70b846">
-  </p>
+![Wiring diagram for the Riska autonomous car](./schemes/wiring_diagram.jpeg)
 
 ### 3.3 Reasons for Using Our Motors
 We selected two 310 DC Geared Encoder Motors. These motors are installed on the vehicle's rear axle, offering the torque and speed necessary for both stability and maneuverability.
